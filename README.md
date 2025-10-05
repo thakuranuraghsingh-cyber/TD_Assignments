@@ -1,2 +1,2 @@
-# Assignment_1
-Task 1(Basic Mathematical operation) and task 2(Personal greetings) 
+# TD_Assignments
+Task 1: Perform Basic Mathematical Operations and Task 2: Create a Personalized Greeting
